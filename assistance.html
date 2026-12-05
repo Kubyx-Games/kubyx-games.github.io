@@ -1,0 +1,96 @@
+<title>Brick Blast · Assistance</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Aide et contact pour le jeu Brick Blast">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;1,400&family=Russo+One&display=swap">
+<style>
+/* Mise en page : une colonne de lecture, un bandeau-titre aux couleurs du jeu (indigo et or) */
+:root{
+  --bg:#f7f5fc;
+  --panel:#ffffff;
+  --ink:#1b1638;
+  --muted:#5b5680;
+  --line:#e2ddf2;
+  --gold:#a8670a;
+  --band:#120c33;
+  --band-ink:#fff6d8;
+  --display:"Russo One","Exo 2",system-ui,sans-serif;
+  --body:"Exo 2",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#0a081c; --panel:#130f2e; --ink:#efecff; --muted:#aaa4d6; --line:#29234f; --gold:#ffd23f; --band:#05040f; --band-ink:#fff6d8; color-scheme:dark; }
+}
+:root[data-theme="dark"]{ --bg:#0a081c; --panel:#130f2e; --ink:#efecff; --muted:#aaa4d6; --line:#29234f; --gold:#ffd23f; --band:#05040f; --band-ink:#fff6d8; color-scheme:dark; }
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+.band{background:var(--band);color:var(--band-ink)}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.band .wrap{padding-block:36px 30px;display:grid;gap:10px}
+.brand{font-family:var(--display);font-size:15px;letter-spacing:.14em;color:#ffd23f}
+h1{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(28px,6vw,40px);line-height:1.1;text-wrap:balance}
+.band p{margin:0;color:#cfc9f2;font-size:15px}
+main .wrap{padding-block:28px 56px;display:grid;gap:26px}
+.summary{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:8px}
+.summary h2{margin:0;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-family:var(--body);font-weight:700}
+.summary ul{margin:0;padding-left:20px;display:grid;gap:4px}
+section{display:grid;gap:8px}
+section h2{margin:0;font-family:var(--display);font-weight:400;font-size:21px;letter-spacing:.02em;text-wrap:balance}
+p,li{max-width:66ch}
+p{margin:0}
+ul{margin:0;padding-left:20px;display:grid;gap:4px}
+a{color:var(--gold);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3px}
+.mail{font-weight:700;user-select:all;word-break:break-all}
+.meta{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+
+<header class="band">
+  <div class="wrap">
+    <span class="brand">BRICK BLAST</span>
+    <h1>Assistance</h1>
+    <p>Une question, un problème, une idée ? On est là.</p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="summary" role="note" aria-label="Nous écrire">
+      <h2>Nous écrire</h2>
+      <p>Écris-nous à <a class="mail" href="mailto:kubyx.contacts@gmail.com">kubyx.contacts@gmail.com</a>. Précise ton téléphone (Android ou iPhone) et, si possible, ajoute une capture d'écran. Nous répondons en général sous quelques jours.</p>
+    </div>
+
+    <section aria-labelledby="q1">
+      <h2 id="q1">J'ai changé de téléphone : comment retrouver ma partie ?</h2>
+      <p><strong>Sur iPhone</strong>, ta progression est sauvegardée dans ton iCloud. Connecte-toi avec le même compte Apple et vérifie qu'iCloud est activé dans <em>Réglages → ton nom → iCloud</em>, puis ouvre le jeu.</p>
+      <p><strong>Sur Android</strong>, elle est sauvegardée avec Google Play Jeux. Connecte-toi avec le même compte Google, puis ouvre le jeu.</p>
+      <p>Le jeu compare alors la sauvegarde du téléphone et celle du compte, et garde la plus avancée.</p>
+    </section>
+
+    <section aria-labelledby="q2">
+      <h2 id="q2">J'ai acheté le bloqueur de pub mais je vois encore des pubs</h2>
+      <p>Le bloqueur retire les pubs entre les parties. Les pubs qui rapportent des pièces (doubler tes pièces, revivre, +10 pièces) restent proposées : tu choisis de les regarder ou non.</p>
+      <p>Si le bloqueur ne s'est pas activé (nouveau téléphone, réinstallation) : sur iPhone, ouvre la boutique et touche <em>Restaurer mes achats</em> ; sur Android, il revient tout seul au lancement du jeu.</p>
+    </section>
+
+    <section aria-labelledby="q3">
+      <h2 id="q3">Je n'ai pas reçu mes pièces après un achat</h2>
+      <p>Ferme complètement le jeu puis rouvre-le : les achats en attente sont livrés au lancement. Si le problème continue, écris-nous avec la date de l'achat. Pour un remboursement, la demande se fait auprès d'Apple (<a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>) ou de Google Play.</p>
+    </section>
+
+    <section aria-labelledby="q4">
+      <h2 id="q4">Pourquoi faut-il Internet pour jouer ?</h2>
+      <p>Le jeu est gratuit grâce aux publicités, qui ont besoin d'Internet. Avec le bloqueur de pub, tu peux jouer sans connexion. La Communauté et le classement ont aussi besoin d'Internet.</p>
+    </section>
+
+    <section aria-labelledby="q5">
+      <h2 id="q5">Signaler un niveau de la Communauté</h2>
+      <p>Dans <em>Créatif → Communauté</em>, touche <em>Signaler</em> sous le niveau. Un niveau signalé plusieurs fois est caché automatiquement. Tu peux aussi nous écrire en donnant le nom du niveau et de son auteur.</p>
+    </section>
+
+    <section aria-labelledby="q6">
+      <h2 id="q6">Supprimer mes données</h2>
+      <p>Tu peux retirer tes niveaux publiés dans <em>Créatif → Mes niveaux</em>. Pour toute autre demande, écris-nous. Tout est expliqué dans les <a href="confidentialite.html" target="_blank" rel="noopener">règles de confidentialité</a>.</p>
+    </section>
+
+    <p class="meta">Brick Blast pour Android et iPhone · <a href="confidentialite.html" target="_blank" rel="noopener">Confidentialité</a> · <a href="conditions.html" target="_blank" rel="noopener">Conditions d'utilisation</a></p>
+  </div>
+</main>
