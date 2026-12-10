@@ -48,7 +48,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3
   <div class="wrap">
     <span class="brand">BRICK BLAST</span>
     <h1>Règles de confidentialité</h1>
-    <p>Dernière mise à jour : 23 novembre 2026</p>
+    <p>Dernière mise à jour : 10 décembre 2026</p>
   </div>
 </header>
 
@@ -60,8 +60,8 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3
       <h2>En bref</h2>
       <ul>
         <li>Tu n'as pas de compte à créer : le jeu ne te demande ni ton nom, ni ton adresse e-mail.</li>
-        <li>Ta progression (niveaux, scores, pièces, trophées, réglages, niveaux créés) est gardée sur ton téléphone et sauvegardée sur ton compte Google (Google Play Jeux, sur Android) ou Apple (iCloud, sur iPhone). Nous ne la recevons pas.</li>
-        <li>Si tu publies un niveau dans la Communauté, il devient visible par tous les joueurs, avec ton pseudo Google Play Jeux ou Game Center. Ton score du mode Infini peut apparaître dans le classement mondial de Google Play Jeux ou de Game Center.</li>
+        <li>Ta progression (niveaux, scores, pièces, trophées, réglages, niveaux créés) est gardée sur ton téléphone et sauvegardée sur ton compte Google (Google Play Jeux, sur Android) ou Apple (iCloud, sur iPhone). Nous ne la recevons pas, sauf ton meilleur score du mode Infini, pour le classement.</li>
+        <li>Si tu publies un niveau dans la Communauté, il devient visible par tous les joueurs, avec ton pseudo Google Play Jeux ou Game Center. Ton meilleur score du mode Infini apparaît dans le classement du jeu, avec ton pseudo si tu es connecté et que tu l'acceptes, sinon de façon anonyme (« Joueur n°… »).</li>
         <li>Le jeu affiche des publicités de Google (AdMob). C'est Google qui traite les données liées aux pubs, avec ton accord pour les pubs personnalisées.</li>
         <li>Nous ne vendons aucune donnée.</li>
       </ul>
@@ -99,13 +99,19 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3
     <section aria-labelledby="s2ios">
       <h2 id="s2ios">Sur iPhone : la sauvegarde iCloud et Game Center</h2>
       <p><strong>iCloud.</strong> Sur iPhone, ta progression (niveaux, pièces, trophées, objets, réglages, niveaux créés) est sauvegardée dans ton iCloud, sur ton compte Apple, dans un espace réservé au jeu. Seul Brick Blast peut la lire, et nous n'y avons pas accès. Si iCloud est désactivé, le jeu fonctionne quand même, mais ta progression reste seulement sur l'iPhone.</p>
-      <p><strong>Game Center.</strong> Si tu es connecté à Game Center (le service de jeu d'Apple), le jeu utilise ton pseudo Game Center pour signer les niveaux que tu publies, et envoie ton score du mode Infini au classement mondial. Ces données sont gérées par Apple : <a href="https://www.apple.com/fr/legal/privacy/" target="_blank" rel="noopener">règles de confidentialité d'Apple</a>.</p>
+      <p><strong>Game Center.</strong> Si tu es connecté à Game Center (le service de jeu d'Apple), le jeu utilise ton pseudo Game Center pour signer les niveaux que tu publies et, si tu le veux, pour afficher ton pseudo dans le classement du jeu. Ces données sont gérées par Apple : <a href="https://www.apple.com/fr/legal/privacy/" target="_blank" rel="noopener">règles de confidentialité d'Apple</a>.</p>
     </section>
 
     <section aria-labelledby="s2c">
       <h2 id="s2c">Le classement et les niveaux de la communauté</h2>
-      <p><strong>Le classement mondial.</strong> À la fin de chaque partie du mode Infini, ton score est envoyé au classement de Google Play Jeux (ou de Game Center sur iPhone), si tu es connecté. Il y apparaît avec ton pseudo et ton avatar, selon les réglages de visibilité de ton profil Play Jeux. Ce classement est géré par Google.</p>
-      <p><strong>Les niveaux de la communauté.</strong> Pour publier, aimer et signaler des niveaux, le jeu utilise Google Firebase, un service de Google qui nous sert de serveur. Au premier usage, Firebase crée pour ton installation un <strong>identifiant anonyme</strong> : un code au hasard, sans nom, sans e-mail, sans mot de passe. Il sert seulement à savoir qui a publié quel niveau et à empêcher d'aimer ou de signaler deux fois le même niveau.</p>
+      <p><strong>Le classement.</strong> Le classement du mode Infini est le nôtre : il est commun aux joueurs iPhone et Android, et enregistré sur Google Firebase (voir ci-dessous) avec ton identifiant anonyme. Quand tu bats ton record en Infini, nous enregistrons :</p>
+      <ul>
+        <li>ton meilleur score et la vague atteinte pendant cette partie ;</li>
+        <li>ton pseudo Google Play Jeux ou Game Center, seulement si tu es connecté et que la case « Afficher mon pseudo » (sur l'écran du classement) est cochée ;</li>
+        <li>le type d'appareil (Android, iPhone ou navigateur) et la date.</li>
+      </ul>
+      <p>Ces informations sont <strong>visibles par tous les joueurs</strong>. Si tu n'es pas connecté, ou si tu décoches « Afficher mon pseudo », ton score apparaît quand même, mais sous un nom anonyme : « Joueur n° » suivi d'un numéro tiré de ton identifiant anonyme. Ton identifiant anonyme est aussi gardé dans ta sauvegarde Google ou iCloud, pour que tu retrouves ta place au classement sur un nouveau téléphone. Ta ligne reste dans le classement tant que le jeu existe ; pour la faire retirer, écris-nous (voir « Tes droits »).</p>
+      <p><strong>Les niveaux de la communauté.</strong> Pour le classement, et pour publier, aimer et signaler des niveaux, le jeu utilise Google Firebase, un service de Google qui nous sert de serveur. Au premier usage, Firebase crée pour ton installation un <strong>identifiant anonyme</strong> : un code au hasard, sans nom, sans e-mail, sans mot de passe. Il sert seulement à savoir qui a publié quel niveau, à empêcher d'aimer ou de signaler deux fois le même niveau, et à tenir ta ligne du classement.</p>
       <p>Quand tu publies un niveau, nous enregistrons :</p>
       <ul>
         <li>le niveau lui-même (son dessin et son nom) ;</li>
@@ -116,7 +122,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3
       <p>Le niveau, son nom et ton pseudo sont <strong>visibles par tous les joueurs</strong>. Quand tu aimes ou signales un niveau, nous enregistrons le lien entre ton identifiant anonyme et ce niveau, sans le montrer aux autres joueurs.</p>
       <p>Comme tout serveur, Firebase reçoit ton adresse IP pour répondre au jeu. Google la traite pour faire fonctionner et protéger le service ; nous ne la gardons pas.</p>
       <p><strong>Combien de temps.</strong> Un niveau publié reste en ligne jusqu'à ce que tu le retires (<em>Créatif → Mes niveaux → Retirer</em>) ou que nous le supprimions. Un niveau signalé par plusieurs joueurs est caché, et nous pouvons supprimer tout niveau qui ne respecte pas les <a href="conditions.html" target="_blank" rel="noopener">conditions d'utilisation</a>.</p>
-      <p>Si tu ne publies rien, n'aimes rien et ne signales rien, seul ton identifiant anonyme est créé, pour pouvoir afficher la liste des niveaux.</p>
+      <p>Si tu ne publies rien, n'aimes rien et ne signales rien, seuls ton identifiant anonyme et, si tu as joué en Infini, ta ligne du classement sont enregistrés.</p>
     </section>
 
     <section aria-labelledby="s3">
@@ -128,7 +134,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3
       <h2 id="s4">Ce que nous ne faisons pas</h2>
       <ul>
         <li>Nous ne te demandons aucune information personnelle.</li>
-        <li>Notre seul serveur (Google Firebase) ne garde que les niveaux publiés, les « J'aime » et les signalements décrits plus haut. Ta progression n'y est pas.</li>
+        <li>Notre seul serveur (Google Firebase) ne garde que les niveaux publiés, les « J'aime », les signalements et le classement décrits plus haut. Le reste de ta progression n'y est pas.</li>
         <li>Nous ne vendons ni ne louons aucune donnée.</li>
         <li>Les seuls services qui reçoivent des données sont ceux de Google et d'Apple décrits plus haut (publicités, Google Play Jeux, Game Center, iCloud, Firebase, achats).</li>
       </ul>
@@ -141,7 +147,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3
 
     <section aria-labelledby="s6">
       <h2 id="s6">Tes droits</h2>
-      <p>Le Règlement général sur la protection des données (RGPD) te donne le droit d'accéder à tes données, de les faire corriger ou supprimer, et de t'opposer à leur utilisation. Tu peux retirer toi-même un niveau publié depuis <em>Créatif → Mes niveaux</em>. Pour toute autre demande sur les niveaux publiés, tes « J'aime » ou tes signalements, écris-nous en indiquant le nom du niveau ou ton pseudo. Les demandes qui concernent les pubs se font directement auprès de Google, ou en changeant ton choix dans <em>Réglages → Choix des pubs</em>.</p>
+      <p>Le Règlement général sur la protection des données (RGPD) te donne le droit d'accéder à tes données, de les faire corriger ou supprimer, et de t'opposer à leur utilisation. Tu peux retirer toi-même un niveau publié depuis <em>Créatif → Mes niveaux</em>. Tu peux rendre ta ligne du classement anonyme toi-même, en décochant « Afficher mon pseudo » sur l'écran du classement. Pour toute autre demande sur les niveaux publiés, ta ligne du classement, tes « J'aime » ou tes signalements, écris-nous en indiquant le nom du niveau, ton pseudo ou ton numéro de joueur. Les demandes qui concernent les pubs se font directement auprès de Google, ou en changeant ton choix dans <em>Réglages → Choix des pubs</em>.</p>
       <p>Pour toute question, écris-nous. Tu peux aussi adresser une réclamation à la CNIL : <a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>.</p>
     </section>
 
