@@ -3,43 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kubyx Games · Brick Blast</title>
-<meta name="description" content="Kubyx Games, développeur de Brick Blast : Casse-Brique, sur Google Play et l'App Store.">
+<title>Kubyx Games · Nos jeux</title>
+<meta name="description" content="Kubyx Games, studio indépendant : Brick Blast (casse-briques) et Wordville (jeu de mots), sur Google Play et l'App Store.">
 <link rel="icon" href="icone.png">
 <style>
   *{box-sizing:border-box}
   body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;
-    background:radial-gradient(120% 80% at 50% 25%,#2a1470 0%,#0a061e 60%,#04030c 100%);padding:32px 20px}
-  main{max-width:520px;width:100%;text-align:center}
-  .studio{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#b9b2e8;margin:0 0 28px}
-  img{width:128px;height:128px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.6),0 0 40px rgba(255,190,60,.25)}
-  h1{margin:18px 0 6px;font-size:42px;line-height:1;background:linear-gradient(180deg,#fff8d6,#ffd23f 50%,#ff8a2b);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .tag{margin:0 0 26px;color:#d9d4f7;font-size:17px;line-height:1.45}
-  .stores{display:grid;gap:12px;margin-bottom:34px}
-  .btn{display:block;padding:14px 18px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;color:#2a1600;background:linear-gradient(180deg,#ffe27a,#ffb020);box-shadow:0 6px 18px rgba(255,170,40,.3)}
-  .btn:hover{filter:brightness(1.06)}
+    background:radial-gradient(120% 80% at 50% 20%,#2a1470 0%,#0a061e 60%,#04030c 100%);padding:36px 18px}
+  main{max-width:720px;width:100%;text-align:center}
+  h1{margin:0 0 6px;font-size:40px;letter-spacing:.06em;background:linear-gradient(180deg,#fff8d6,#ffd23f 55%,#ff8a2b);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tag{margin:0 0 30px;color:#cfc9f2;font-size:16px}
+  .jeux{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:30px}
+  .jeu{display:grid;gap:10px;justify-items:center;padding:22px 18px 20px;border-radius:20px;text-decoration:none;color:#fff;
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .15s,background .15s}
+  .jeu:hover{transform:translateY(-3px);background:rgba(255,255,255,.09)}
+  .jeu img{height:128px;width:auto;max-width:100%;object-fit:contain}
+  .jeu.bb img{width:128px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.5),0 0 30px rgba(255,190,60,.25)}
+  .jeu.wv{background:linear-gradient(180deg,rgba(90,50,140,.45),rgba(40,20,70,.45));border-color:rgba(242,196,90,.3)}
+  .jeu h2{margin:4px 0 0;font-size:26px}
+  .jeu.bb h2{color:#ffd23f}
+  .jeu.wv h2{color:#f2c45a;font-family:Georgia,"Times New Roman",serif}
+  .jeu p{margin:0;color:#d9d4f7;font-size:15px;line-height:1.45}
+  .jeu .voir{margin-top:6px;font-weight:700;font-size:15px;color:#2a1600;background:linear-gradient(180deg,#ffe27a,#ffb020);padding:9px 18px;border-radius:12px}
   nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:14px}
   nav a{color:#c9c3f2}
-  footer{margin-top:22px;font-size:13px;color:#8f88c4}
+  footer{margin-top:18px;font-size:13px;color:#8f88c4}
   footer a{color:#c9c3f2}
 </style>
 </head>
 <body>
 <main>
-  <p class="studio">Kubyx Games</p>
-  <img src="icone.png" alt="Icône de Brick Blast">
-  <h1>Brick Blast</h1>
-  <p class="tag">Le casse-briques avec des super bonus, 100 niveaux, un mode Infini et un éditeur de niveaux. Gratuit.</p>
-  <div class="stores">
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.kubyx.brickblast">Télécharger sur Google Play</a>
-    <a class="btn" href="https://apps.apple.com/app/id6838333649">Télécharger sur l’App Store</a>
+  <h1>KUBYX GAMES</h1>
+  <p class="tag">Studio indépendant de jeux mobiles</p>
+  <div class="jeux">
+    <a class="jeu bb" href="brick-blast/">
+      <img src="icone.png" alt="Icône de Brick Blast" width="128" height="128">
+      <h2>Brick Blast</h2>
+      <p>Le casse-briques avec des super bonus, 100 niveaux, un mode Infini et un éditeur de niveaux.</p>
+      <span class="voir">Voir le jeu</span>
+    </a>
+    <a class="jeu wv" href="wordville/">
+      <img src="wordville/bob.webp" alt="Bob, un héros de Wordville" width="128" height="128">
+      <h2>Wordville</h2>
+      <p>Trouve des mots dans la grille : chaque mot devient une attaque contre les monstres.</p>
+      <span class="voir">Voir le jeu</span>
+    </a>
   </div>
-  <nav>
-    <a href="confidentialite.html">Règles de confidentialité</a>
-    <a href="conditions.html">Conditions d’utilisation</a>
-    <a href="assistance.html">Assistance</a>
-    <a href="mentions-legales.html">Mentions légales</a>
-  </nav>
+  <nav><a href="mentions-legales.html">Mentions légales</a></nav>
   <footer>Contact : <a href="mailto:kubyx.contacts@gmail.com">kubyx.contacts@gmail.com</a></footer>
 </main>
 </body>
