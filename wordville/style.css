@@ -28,3 +28,8 @@ a{color:var(--gold);text-underline-offset:3px}
 .mail{font-weight:700;word-break:break-all}
 .meta{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
 nav.docs{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
+.langues{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:4px}
+.langues a{color:#e2d4f3}
+.langues strong{color:var(--or)}
+section{scroll-margin-top:16px}
+main{overflow-wrap:anywhere}
